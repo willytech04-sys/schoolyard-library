@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Services</title>
+    <link rel="icon" href="pics/school logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="services.css">
+    
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">Egerton University</div>
+    <div class="menu-icon" id="menuIcon"><i class="fas fa-bars"></i></div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+        <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+    <h1><i class="fas fa-book-open"></i> Our Library Services</h1>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-book"></i></div>
+            <h3>Book Lending</h3>
+            <p>Borrow textbooks, novels, journals, and reference materials using your student or staff ID.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-search"></i></div>
+            <h3>Online Catalogue</h3>
+            <p>Search for available books and digital resources using our online library system.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-users"></i></div>
+            <h3>Study Rooms</h3>
+            <p>Reserve private and group study rooms for focused learning and discussions.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-wifi"></i></div>
+            <h3>Free Wi-Fi</h3>
+            <p>Enjoy high-speed internet access in all library sections for research and study.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-print"></i></div>
+            <h3>Printing & Photocopying</h3>
+            <p>Print, scan, and photocopy academic materials at affordable student rates.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon"><i class="fas fa-user-graduate"></i></div>
+            <h3>Research Assistance</h3>
+            <p>Get help from librarians with research, citations, and academic resources.</p>
+        </div>
+
+    </div>
+</main>
+
+<footer class="footer-section">
+    <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Authors</a>
+    </div>
+    <p>&copy; 2025 School Library. All rights reserved.</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const menuIcon = document.getElementById("menuIcon");
+    const navLinks = document.getElementById("navLinks");
+
+    menuIcon.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("show");
+        });
+    });
+});
+</script>
+
+</body>
+</html>

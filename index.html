@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchoolYard Library</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="Docs/logo.jpg" type="image/x-icon">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            SchoolYard University <i class="bi bi-trophy-fill"></i>
+        </div>
+
+        <div class="menu-icon" id="menuIcon">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="services.html"><i class="fas fa-cogs"></i> Services</a></li>
+            <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Welcome to the SchoolYard Library</h1>
+            <p>Your gateway to knowledge and learning.</p>
+
+            <section class="search-section">
+                <form action="#" method="get" class="search-bar">
+                    <input type="text" name="q" placeholder="Search for books...">
+                    <button type="submit">Search</button>
+                </form>
+            </section>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Top Reads -->
+        <section id="top-reads" class="book-section">
+            <h2><i class="fas fa-book"></i> Top Reads of the Week</h2>
+
+            <div class="book-grid">
+                <div class="book-card">
+                    <img src="Docs/AI-2.jpeg" alt="Structure and Interpretation of Computer Programs">
+                    <h5>Artificial Intelligence</h5>
+                    <p>A classic computer science textbook that teaches fundamental concepts through Scheme.</p>
+                    <p class="author">By Harold & Gerald Ray Sussman</p>
+                </div>
+
+                <div class="book-card">
+                    <img src="Docs/algorithms.jpeg" alt="Introduction to Algorithms">
+                    <h5>Introduction to Algorithms</h5>
+                    <p>The classic textbook that explains algorithms and data structures.</p>
+                    <p class="author">By Thomas H. Cormen et al</p>
+                </div>
+
+                <div class="book-card">
+                    <img src="Docs/clean-code.jpeg" alt="Clean Code">
+                    <h5>Clean Code</h5>
+                    <p>A must-read for programmers who want to write maintainable code.</p>
+                    <p class="author">By Robert C. Martin</p>
+                </div>
+
+                <div class="book-card">
+                    <img src="Docs/design-patterns.jpeg" alt="Design Patterns">
+                    <h5>Design Patterns</h5>
+                    <p>Introduces 23 classic design patterns used in software development.</p>
+                    <p class="author">By Gamma, Helm, Vlissides</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Announcements -->
+        <section id="announcements" class="announcements-section">
+            <h2><i class="fas fa-bullhorn"></i> Announcements</h2>
+
+            <div class="announcement-card">
+                <h4>New Wi-Fi Service Available</h4>
+                <p>Students can now enjoy free high-speed Wi-Fi access in all library study areas.</p>
+            </div>
+
+            <div class="announcement-card">
+                <h4>Book Return Reminder</h4>
+                <p>Please return overdue books before September 30, 2025, to avoid late fees.</p>
+            </div>
+        </section>
+
+        <!-- Rules -->
+        <section id="services" class="rules-section">
+            <h2><i class="fas fa-book-open"></i> Library Rules</h2>
+            <ul>
+                <li>Maintain silence in all study areas.</li>
+                <li>Group study rooms must be booked in advance.</li>
+                <li>Lost or damaged books must be replaced or paid for.</li>
+            </ul>
+        </section>
+
+        <!-- Quote -->
+        <section class="quote-section">
+            <h2>Inspirational Quote</h2>
+            <blockquote class="quote">
+                "The more that you read, the more things you will know. The more that you learn, the more places you'll go."
+                <cite>- Dr. Seuss</cite>
+            </blockquote>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://willytech04-sys.github.io/portfolio/">Author</a>
+        </div>
+        <p>&copy; 2025 School Library. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    
+    <script src="Docs/main.js"></script>
+
+</body>
+</html>
